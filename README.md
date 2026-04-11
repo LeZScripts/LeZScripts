@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Lekhit Zambre
 
-I am a Third-year Information Technology student with a strong interest in **JAVA, MERN, DevOps**.
+I am a Third-year Information Technology student with a strong interest in **JAVA, MERN**.
 
 ## 🔗 Connect With Me
 
