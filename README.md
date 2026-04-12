@@ -13,5 +13,5 @@ I am a Third-year Information Technology student with a strong interest in **JAV
 
 | Category | Technologies |
 |--------|-------------|
-| **Languages** | Java |
+| **Languages** | Java, Python |
 | **Tools & Platforms** | Git, GitHub |
