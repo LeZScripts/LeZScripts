@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Lekhit Zambre
 
-I am a Final-year Information Technology student with a strong interest in **JAVA, MERN**.
+I am a Final-year Information Technology student with a strong interest in **Python, MERN**.
 
 ## 🔗 Connect With Me
 
