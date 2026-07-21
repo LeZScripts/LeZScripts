@@ -6,7 +6,6 @@ I am a Final-year Information Technology student with a strong interest in **Pyt
 
 - 📧 Email: zlekhit@gmail.com  
 - 💼 LinkedIn: https://www.linkedin.com/in/lekhit-zambre-19610a28b   
-- 🐙 GitHub: https://github.com/LeZScripts  
 
 
 ## 🚀 Tech Arsenal
