@@ -13,5 +13,5 @@ I am a Final-year Information Technology student with a strong interest in **Pyt
 
 | Category | Technologies |
 |--------|-------------|
-| **Languages** | Java, Python |
+| **Languages** | Python |
 | **Tools & Platforms** | Git, GitHub |
